@@ -1,0 +1,1880 @@
+[
+ {
+  "en": "just now",
+  "ja": "たった今",
+  "pt": "agora",
+  "where": "assets.rs"
+ },
+ {
+  "en": "{} min ago",
+  "ja": "{}分前",
+  "pt": "há {} min",
+  "where": "assets.rs"
+ },
+ {
+  "en": "{} h ago",
+  "ja": "{}時間前",
+  "pt": "há {} h",
+  "where": "assets.rs"
+ },
+ {
+  "en": "{} days ago",
+  "ja": "{}日前",
+  "pt": "há {} dias",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Popular new brushes",
+  "ja": "人気の新作ブラシ",
+  "pt": "Pincéis novos populares",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Top free daily",
+  "ja": "今日の無料トップ",
+  "pt": "Grátis do dia",
+  "where": "assets.rs"
+ },
+ {
+  "en": "New",
+  "ja": "新着",
+  "pt": "Novos",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Official materials",
+  "ja": "公式素材",
+  "pt": "Materiais oficiais",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Pens & Brushes",
+  "ja": "ペン・ブラシ",
+  "pt": "Canetas e pincéis",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Stamps",
+  "ja": "スタンプ",
+  "pt": "Carimbos",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Backgrounds",
+  "ja": "背景",
+  "pt": "Fundos",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Patterns",
+  "ja": "パターン",
+  "pt": "Padrões",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Pose",
+  "ja": "ポーズ",
+  "pt": "Poses",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Removed from Saved",
+  "ja": "保存から外しました",
+  "pt": "Removido dos salvos",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Saved — kept on this PC, works offline",
+  "ja": "保存しました（このPCに保存・オフラインでも表示）",
+  "pt": "Salvo — fica neste PC, funciona offline",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Open on clip-studio.com",
+  "ja": "サイトで開く",
+  "pt": "Abrir no site",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Connecting to Clip Studio Assets…",
+  "ja": "CLIP STUDIO ASSETSに接続中…",
+  "pt": "Conectando ao Clip Studio Assets…",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Offline — nothing saved yet",
+  "ja": "オフライン — 保存データなし",
+  "pt": "Offline — nada salvo ainda",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Live · updated {}",
+  "ja": "ライブ · {}に更新",
+  "pt": "Ao vivo · atualizado {}",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Offline · showing picks from {}",
+  "ja": "オフライン · {}の内容を表示",
+  "pt": "Offline · mostrando a seleção de {}",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Saved {} · refreshing…",
+  "ja": "{}に保存 · 更新中…",
+  "pt": "Salvo {} · atualizando…",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Today's top materials",
+  "ja": "今日の人気素材",
+  "pt": "Materiais em alta hoje",
+  "where": "assets.rs"
+ },
+ {
+  "en": "From the community",
+  "ja": "コミュニティから",
+  "pt": "Da comunidade",
+  "where": "assets.rs"
+ },
+ {
+  "en": "See all on Assets  →",
+  "ja": "ASSETSですべて見る →",
+  "pt": "Ver tudo no Assets  →",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Community picks need the internet once",
+  "ja": "コミュニティのおすすめは一度だけ接続が必要です",
+  "pt": "As escolhas da comunidade precisam de internet uma vez",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Everything else in the Hub works offline. After the first load, the picks stay saved on this PC.",
+  "ja": "Hubのほかの機能はすべてオフラインで動作します。一度読み込めば、このPCに保存されます。",
+  "pt": "Todo o resto do Hub funciona offline. Depois da primeira carga, a seleção fica salva neste PC.",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Open in browser",
+  "ja": "ブラウザで開く",
+  "pt": "Abrir no navegador",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Search by keyword",
+  "ja": "キーワードで検索",
+  "pt": "Buscar por palavra-chave",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Saved on this PC",
+  "ja": "このPCに保存",
+  "pt": "Salvos neste PC",
+  "where": "assets.rs"
+ },
+ {
+  "en": "View more",
+  "ja": "もっと見る",
+  "pt": "Ver mais",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Recommended Materials",
+  "ja": "おすすめ素材",
+  "pt": "Materiais recomendados",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Learn and get help",
+  "ja": "学ぶ・サポート",
+  "pt": "Aprender e ajuda",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Community tutorials",
+  "ja": "コミュニティの講座",
+  "pt": "Tutoriais da comunidade",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Official tutorials",
+  "ja": "公式講座",
+  "pt": "Tutoriais oficiais",
+  "where": "assets.rs"
+ },
+ {
+  "en": "From the basics to advanced features",
+  "ja": "基本から上級機能まで",
+  "pt": "Do básico às funções avançadas",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Questions and answers",
+  "ja": "質問と回答",
+  "pt": "Perguntas e respostas",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Ask the community",
+  "ja": "コミュニティに質問",
+  "pt": "Pergunte à comunidade",
+  "where": "assets.rs"
+ },
+ {
+  "en": "User support",
+  "ja": "ユーザーサポート",
+  "pt": "Suporte ao usuário",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Guides and contact",
+  "ja": "ガイドとお問い合わせ",
+  "pt": "Guias e contato",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Content ID: ",
+  "ja": "コンテンツID：",
+  "pt": "ID do conteúdo: ",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Couldn't load this page — you may be offline.",
+  "ja": "ページを読み込めませんでした（オフラインの可能性）。",
+  "pt": "Não deu para carregar — talvez você esteja offline.",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Get it on Clip Studio Assets",
+  "ja": "CLIP STUDIO ASSETSで入手",
+  "pt": "Obter no Clip Studio Assets",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Downloads use your own sign-in on the site and Clip Studio. The Hub never touches your account.",
+  "ja": "ダウンロードはサイトとCLIP STUDIOでのあなたのログインで行います。Hubはアカウントに触れません。",
+  "pt": "O download usa o seu login no site e no Clip Studio. O Hub nunca mexe na sua conta.",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Type",
+  "ja": "種類",
+  "pt": "Tipo",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Tag",
+  "ja": "タグ",
+  "pt": "Tags",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Compatible software",
+  "ja": "対応ソフト",
+  "pt": "Software compatível",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Content ID:",
+  "ja": "コンテンツID：",
+  "pt": "ID do conteúdo:",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Copy",
+  "ja": "コピー",
+  "pt": "Copiar",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Content ID copied",
+  "ja": "コンテンツIDをコピーしました",
+  "pt": "ID copiado",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Published:",
+  "ja": "公開：",
+  "pt": "Publicado:",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Last updated:",
+  "ja": "最終更新：",
+  "pt": "Atualizado:",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Creator on Clip Studio Assets",
+  "ja": "CLIP STUDIO ASSETSのクリエイター",
+  "pt": "Criador no Clip Studio Assets",
+  "where": "assets.rs"
+ },
+ {
+  "en": "View profile",
+  "ja": "プロフィールを見る",
+  "pt": "Ver perfil",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Close",
+  "ja": "閉じる",
+  "pt": "Fechar",
+  "where": "assets.rs"
+ },
+ {
+  "en": "Brushes and tools",
+  "ja": "ブラシとツール",
+  "pt": "Pincéis e ferramentas",
+  "where": "data.rs"
+ },
+ {
+  "en": "Images and textures",
+  "ja": "画像とテクスチャ",
+  "pt": "Imagens e texturas",
+  "where": "data.rs"
+ },
+ {
+  "en": "3D models",
+  "ja": "3Dモデル",
+  "pt": "Modelos 3D",
+  "where": "data.rs"
+ },
+ {
+  "en": "Poses",
+  "ja": "ポーズ",
+  "pt": "Poses",
+  "where": "data.rs"
+ },
+ {
+  "en": "Balloons",
+  "ja": "フキダシ",
+  "pt": "Balões",
+  "where": "data.rs"
+ },
+ {
+  "en": "Frame templates",
+  "ja": "コマ枠テンプレート",
+  "pt": "Modelos de quadro",
+  "where": "data.rs"
+ },
+ {
+  "en": "Auto actions",
+  "ja": "オートアクション",
+  "pt": "Ações automáticas",
+  "where": "data.rs"
+ },
+ {
+  "en": "Other",
+  "ja": "その他",
+  "pt": "Outros",
+  "where": "data.rs"
+ },
+ {
+  "en": "Brush",
+  "ja": "ブラシ",
+  "pt": "Pincel",
+  "where": "data.rs"
+ },
+ {
+  "en": "Image",
+  "ja": "画像",
+  "pt": "Imagem",
+  "where": "data.rs"
+ },
+ {
+  "en": "Balloon",
+  "ja": "フキダシ",
+  "pt": "Balão",
+  "where": "data.rs"
+ },
+ {
+  "en": "Frame",
+  "ja": "コマ枠",
+  "pt": "Quadro",
+  "where": "data.rs"
+ },
+ {
+  "en": "Action",
+  "ja": "アクション",
+  "pt": "Ação",
+  "where": "data.rs"
+ },
+ {
+  "en": "Clip Studio Paint EX 5.2 is out",
+  "ja": "CLIP STUDIO PAINT EX 5.2 公開",
+  "pt": "Clip Studio Paint EX 5.2 disponível",
+  "where": "data.rs"
+ },
+ {
+  "en": "Submit your “Tips of the Month”",
+  "ja": "「今月のTIPS」募集中",
+  "pt": "Envie seu “Tips do Mês”",
+  "where": "data.rs"
+ },
+ {
+  "en": "Favorite Christmas materials — #CSPChristmas",
+  "ja": "お気に入りのクリスマス素材 #CSPChristmas",
+  "pt": "Materiais favoritos de Natal — #CSPChristmas",
+  "where": "data.rs"
+ },
+ {
+  "en": "Learn creative processes with videos",
+  "ja": "動画で制作の流れを学ぶ",
+  "pt": "Aprenda processos de criação com vídeos",
+  "where": "data.rs"
+ },
+ {
+  "en": "yesterday",
+  "ja": "昨日",
+  "pt": "ontem",
+  "where": "data.rs"
+ },
+ {
+  "en": "Start · document cache",
+  "ja": "START・ドキュメントキャッシュ",
+  "pt": "Start · cache de documentos",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Copies of .clip files kept by Clip Studio Start (promenade\\dbcache)",
+  "ja": "CLIP STUDIOが保持する.clipファイルのコピー（promenade\\dbcache）",
+  "pt": "Cópias de arquivos .clip guardadas pelo Clip Studio Start (promenade\\dbcache)",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Start · web cache",
+  "ja": "START・Webキャッシュ",
+  "pt": "Start · cache web",
+  "where": "disk.rs"
+ },
+ {
+  "en": "WebView2 cache of the Start window (CacheData)",
+  "ja": "STARTの画面を表示するWebView2のキャッシュ（CacheData）",
+  "pt": "Cache WebView2 da janela do Start (CacheData)",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Start · browser profile",
+  "ja": "START・ブラウザープロファイル",
+  "pt": "Start · perfil do navegador",
+  "where": "disk.rs"
+ },
+ {
+  "en": "WebView2 profile of the Start window (WebView)",
+  "ja": "STARTの画面のWebView2プロファイル（WebView）",
+  "pt": "Perfil WebView2 da janela do Start (WebView)",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Paint · first backups",
+  "ja": "PAINT・初回バックアップ",
+  "pt": "Paint · backups iniciais",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Backups Paint makes when a file is first opened",
+  "ja": "ファイルを最初に開いたときのPAINTのバックアップ",
+  "pt": "Backups que o Paint faz ao abrir um arquivo",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Paint · document backups",
+  "ja": "PAINT・ドキュメントバックアップ",
+  "pt": "Paint · backups de documentos",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Automatic backups of your artworks",
+  "ja": "作品の自動バックアップ",
+  "pt": "Backups automáticos das suas obras",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Installed materials",
+  "ja": "インストール済み素材",
+  "pt": "Materiais instalados",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Brushes, images and 3D you downloaded — not a cache",
+  "ja": "ダウンロードしたブラシ・画像・3D（キャッシュではありません）",
+  "pt": "Pincéis, imagens e 3D que você baixou — não é cache",
+  "where": "disk.rs"
+ },
+ {
+  "en": "Home",
+  "ja": "ホーム",
+  "pt": "Início",
+  "where": "i18n.rs"
+ },
+ {
+  "en": "Demo: would open “{}” in Clip Studio Paint",
+  "ja": "デモ：CLIP STUDIO PAINTで「{}」を開きます",
+  "pt": "Demonstração: abriria “{}” no Clip Studio Paint",
+  "where": "main.rs"
+ },
+ {
+  "en": "Opening “{}” in Clip Studio Paint…",
+  "ja": "CLIP STUDIO PAINTで「{}」を開いています…",
+  "pt": "Abrindo “{}” no Clip Studio Paint…",
+  "where": "main.rs"
+ },
+ {
+  "en": "“{}” is not on this PC — opening Paint",
+  "ja": "「{}」はこのPCにありません。PAINTを開きます",
+  "pt": "“{}” não está neste PC — abrindo o Paint",
+  "where": "main.rs"
+ },
+ {
+  "en": "Clip Studio Paint not found",
+  "ja": "CLIP STUDIO PAINTが見つかりません",
+  "pt": "Clip Studio Paint não encontrado",
+  "where": "main.rs"
+ },
+ {
+  "en": "Demo: would open Clip Studio Paint with a new canvas",
+  "ja": "デモ：CLIP STUDIO PAINTで新規キャンバスを開きます",
+  "pt": "Demonstração: abriria o Clip Studio Paint para uma nova tela",
+  "where": "main.rs"
+ },
+ {
+  "en": "Opening Clip Studio Paint…",
+  "ja": "CLIP STUDIO PAINTを開いています…",
+  "pt": "Abrindo o Clip Studio Paint…",
+  "where": "main.rs"
+ },
+ {
+  "en": "File not available on this PC",
+  "ja": "このPCにファイルがありません",
+  "pt": "Arquivo indisponível neste PC",
+  "where": "main.rs"
+ },
+ {
+  "en": "Opening in your browser…",
+  "ja": "ブラウザで開いています…",
+  "pt": "Abrindo no navegador…",
+  "where": "main.rs"
+ },
+ {
+  "en": "Search artwork, materials, commands…",
+  "ja": "作品・素材・コマンドを検索…",
+  "pt": "Buscar obras, materiais, comandos…",
+  "where": "main.rs"
+ },
+ {
+  "en": "Account & license",
+  "ja": "アカウントとライセンス",
+  "pt": "Conta e licença",
+  "where": "main.rs"
+ },
+ {
+  "en": "Settings",
+  "ja": "設定",
+  "pt": "Configurações",
+  "where": "main.rs"
+ },
+ {
+  "en": "Notifications",
+  "ja": "お知らせ",
+  "pt": "Notificações",
+  "where": "main.rs"
+ },
+ {
+  "en": "Keyboard shortcuts (F1)",
+  "ja": "キーボードショートカット (F1)",
+  "pt": "Atalhos de teclado (F1)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Paint open",
+  "ja": "PAINT起動中",
+  "pt": "Paint aberto",
+  "where": "main.rs"
+ },
+ {
+  "en": "Paint closed",
+  "ja": "PAINT未起動",
+  "pt": "Paint fechado",
+  "where": "main.rs"
+ },
+ {
+  "en": "Clip Studio Paint is running",
+  "ja": "CLIP STUDIO PAINTが起動しています",
+  "pt": "O Clip Studio Paint está aberto",
+  "where": "main.rs"
+ },
+ {
+  "en": "Click to open Clip Studio Paint",
+  "ja": "クリックでCLIP STUDIO PAINTを開く",
+  "pt": "Clique para abrir o Clip Studio Paint",
+  "where": "main.rs"
+ },
+ {
+  "en": "Cloud: 4.66 GB of 10 GB",
+  "ja": "クラウド：4.66 GB / 10 GB",
+  "pt": "Nuvem: 4,66 GB de 10 GB",
+  "where": "main.rs"
+ },
+ {
+  "en": "4.66 / 10 GB",
+  "ja": "4.66 / 10 GB",
+  "pt": "4,66 / 10 GB",
+  "where": "main.rs"
+ },
+ {
+  "en": "New canvas",
+  "ja": "新規キャンバス",
+  "pt": "Nova tela",
+  "where": "main.rs"
+ },
+ {
+  "en": "Projects",
+  "ja": "プロジェクト",
+  "pt": "Projetos",
+  "where": "main.rs"
+ },
+ {
+  "en": "Materials",
+  "ja": "素材",
+  "pt": "Materiais",
+  "where": "main.rs"
+ },
+ {
+  "en": "Assets",
+  "ja": "素材を探す",
+  "pt": "Assets",
+  "where": "main.rs"
+ },
+ {
+  "en": "NAVIGATE",
+  "ja": "メニュー",
+  "pt": "NAVEGAR",
+  "where": "main.rs"
+ },
+ {
+  "en": "Collapse menu",
+  "ja": "メニューを折りたたむ",
+  "pt": "Recolher menu",
+  "where": "main.rs"
+ },
+ {
+  "en": "UPDATE AVAILABLE",
+  "ja": "アップデートがあります",
+  "pt": "ATUALIZAÇÃO DISPONÍVEL",
+  "where": "main.rs"
+ },
+ {
+  "en": "See what’s new",
+  "ja": "変更点を見る",
+  "pt": "Ver o que mudou",
+  "where": "main.rs"
+ },
+ {
+  "en": "Later",
+  "ja": "あとで",
+  "pt": "Depois",
+  "where": "main.rs"
+ },
+ {
+  "en": "Rename in Hub",
+  "ja": "Hubで名前を変更",
+  "pt": "Renomear no Hub",
+  "where": "main.rs"
+ },
+ {
+  "en": "Only the name shown here changes — the .clip file stays the same.",
+  "ja": "ここに表示される名前だけが変わります。.clipファイルはそのままです。",
+  "pt": "Só o nome exibido aqui muda — o arquivo .clip continua igual.",
+  "where": "main.rs"
+ },
+ {
+  "en": "Save",
+  "ja": "保存",
+  "pt": "Salvar",
+  "where": "main.rs"
+ },
+ {
+  "en": "Cancel",
+  "ja": "キャンセル",
+  "pt": "Cancelar",
+  "where": "main.rs"
+ },
+ {
+  "en": "{} new",
+  "ja": "{}件の新着",
+  "pt": "{} novas",
+  "where": "main.rs"
+ },
+ {
+  "en": "Mark all as read",
+  "ja": "すべて既読にする",
+  "pt": "Marcar como lidas",
+  "where": "main.rs"
+ },
+ {
+  "en": "All",
+  "ja": "すべて",
+  "pt": "Tudo",
+  "where": "main.rs"
+ },
+ {
+  "en": "Updates",
+  "ja": "アップデート",
+  "pt": "Atualizações",
+  "where": "main.rs"
+ },
+ {
+  "en": "Events",
+  "ja": "イベント",
+  "pt": "Eventos",
+  "where": "main.rs"
+ },
+ {
+  "en": "Open full page",
+  "ja": "ページ全体を開く",
+  "pt": "Abrir página completa",
+  "where": "main.rs"
+ },
+ {
+  "en": "Language",
+  "ja": "言語",
+  "pt": "Idioma",
+  "where": "main.rs"
+ },
+ {
+  "en": "28 languages. Starts with your Windows language.",
+  "ja": "28言語。最初はWindowsの言語に合わせます。",
+  "pt": "28 idiomas. Começa no idioma do Windows.",
+  "where": "main.rs"
+ },
+ {
+  "en": "Search languages",
+  "ja": "言語を検索",
+  "pt": "Buscar idioma",
+  "where": "main.rs"
+ },
+ {
+  "en": "Appearance",
+  "ja": "外観",
+  "pt": "Aparência",
+  "where": "main.rs"
+ },
+ {
+  "en": "Light or dark. System follows the Windows setting.",
+  "ja": "ライトまたはダーク。システムはWindowsの設定に従います。",
+  "pt": "Claro ou escuro. Sistema segue o Windows.",
+  "where": "main.rs"
+ },
+ {
+  "en": "System",
+  "ja": "システム",
+  "pt": "Sistema",
+  "where": "main.rs"
+ },
+ {
+  "en": "Light",
+  "ja": "ライト",
+  "pt": "Claro",
+  "where": "main.rs"
+ },
+ {
+  "en": "Dark",
+  "ja": "ダーク",
+  "pt": "Escuro",
+  "where": "main.rs"
+ },
+ {
+  "en": "Reduce motion",
+  "ja": "動きを減らす",
+  "pt": "Reduzir movimento",
+  "where": "main.rs"
+ },
+ {
+  "en": "Turns off transitions and animations",
+  "ja": "トランジションとアニメーションをオフにします",
+  "pt": "Desliga transições e animações",
+  "where": "main.rs"
+ },
+ {
+  "en": "Show news on startup",
+  "ja": "起動時にお知らせを表示",
+  "pt": "Avisar novidades ao abrir",
+  "where": "main.rs"
+ },
+ {
+  "en": "Shows a summary when there is an update",
+  "ja": "アップデートがあると概要を表示します",
+  "pt": "Mostra um resumo quando houver atualização",
+  "where": "main.rs"
+ },
+ {
+  "en": "Download extra materials on startup",
+  "ja": "起動時に追加素材をダウンロード",
+  "pt": "Baixar materiais adicionais ao iniciar",
+  "where": "main.rs"
+ },
+ {
+  "en": "Managed by the official Clip Studio",
+  "ja": "公式のCLIP STUDIOが管理します",
+  "pt": "Gerenciado pelo Clip Studio oficial",
+  "where": "main.rs"
+ },
+ {
+  "en": "This app’s performance",
+  "ja": "このアプリのパフォーマンス",
+  "pt": "Desempenho deste app",
+  "where": "main.rs"
+ },
+ {
+  "en": "Measured now, on this PC",
+  "ja": "このPCで今計測した値",
+  "pt": "Medido agora, neste PC",
+  "where": "main.rs"
+ },
+ {
+  "en": "First frame",
+  "ja": "最初のフレーム",
+  "pt": "Primeiro quadro",
+  "where": "main.rs"
+ },
+ {
+  "en": "Catalogs read in",
+  "ja": "カタログ読み込み",
+  "pt": "Catálogos lidos em",
+  "where": "main.rs"
+ },
+ {
+  "en": "Memory (working set)",
+  "ja": "メモリ（ワーキングセット）",
+  "pt": "Memória (working set)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Private memory",
+  "ja": "プライベートメモリ",
+  "pt": "Memória privada",
+  "where": "main.rs"
+ },
+ {
+  "en": "Processes",
+  "ja": "プロセス",
+  "pt": "Processos",
+  "where": "main.rs"
+ },
+ {
+  "en": "1 (no browser)",
+  "ja": "1（ブラウザなし）",
+  "pt": "1 (sem navegador)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Threads",
+  "ja": "スレッド",
+  "pt": "Threads",
+  "where": "main.rs"
+ },
+ {
+  "en": "Last material search",
+  "ja": "直近の素材検索",
+  "pt": "Última busca de materiais",
+  "where": "main.rs"
+ },
+ {
+  "en": "Disk usage",
+  "ja": "ディスク使用量",
+  "pt": "Uso de disco",
+  "where": "main.rs"
+ },
+ {
+  "en": "Read-only: the Hub measures these folders and never changes them.",
+  "ja": "読み取り専用：Hubはサイズを測るだけで、フォルダーは変更しません。",
+  "pt": "Somente leitura: o Hub mede estas pastas e nunca as altera.",
+  "where": "main.rs"
+ },
+ {
+  "en": "Show in folder",
+  "ja": "フォルダーで表示",
+  "pt": "Mostrar na pasta",
+  "where": "main.rs"
+ },
+ {
+  "en": "Start caches: {} · all listed: {} · measured in {} ms",
+  "ja": "STARTのキャッシュ：{} · 合計：{} · 計測 {} ms",
+  "pt": "Caches do Start: {} · tudo listado: {} · medido em {} ms",
+  "where": "main.rs"
+ },
+ {
+  "en": "Measuring…",
+  "ja": "計測中…",
+  "pt": "Medindo…",
+  "where": "main.rs"
+ },
+ {
+  "en": "Measure again",
+  "ja": "もう一度計測",
+  "pt": "Medir de novo",
+  "where": "main.rs"
+ },
+ {
+  "en": "Measure caches",
+  "ja": "キャッシュを計測",
+  "pt": "Medir caches",
+  "where": "main.rs"
+ },
+ {
+  "en": "Data source",
+  "ja": "データの出どころ",
+  "pt": "Fonte dos dados",
+  "where": "main.rs"
+ },
+ {
+  "en": "Demo mode (generated art)",
+  "ja": "デモモード（生成した絵）",
+  "pt": "Modo demonstração (artes geradas)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Local Clip Studio catalogs (read-only)",
+  "ja": "CLIP STUDIOのローカルカタログ（読み取り専用）",
+  "pt": "Catálogos locais do Clip Studio (somente leitura)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Hub state: {}",
+  "ja": "Hubの状態ファイル：{}",
+  "pt": "Estado do Hub: {}",
+  "where": "main.rs"
+ },
+ {
+  "en": "Clip Studio Hub 0.1 · personal experiment · unofficial",
+  "ja": "Clip Studio Hub 0.1 · 個人の実験 · 非公式",
+  "pt": "Clip Studio Hub 0.1 · experimento pessoal · não oficial",
+  "where": "main.rs"
+ },
+ {
+  "en": "New canvas in Clip Studio Paint",
+  "ja": "CLIP STUDIO PAINTで新規キャンバス",
+  "pt": "Nova tela no Clip Studio Paint",
+  "where": "main.rs"
+ },
+ {
+  "en": "Go to Home",
+  "ja": "ホームへ",
+  "pt": "Ir para Início",
+  "where": "main.rs"
+ },
+ {
+  "en": "Go to Projects",
+  "ja": "プロジェクトへ",
+  "pt": "Ir para Projetos",
+  "where": "main.rs"
+ },
+ {
+  "en": "Go to Materials",
+  "ja": "素材へ",
+  "pt": "Ir para Materiais",
+  "where": "main.rs"
+ },
+ {
+  "en": "Discover Assets and Tips",
+  "ja": "ASSETSとTIPSを見る",
+  "pt": "Descobrir Assets e Tips",
+  "where": "main.rs"
+ },
+ {
+  "en": "License and activation code",
+  "ja": "ライセンスとアクティベーションコード",
+  "pt": "Licença e código de ativação",
+  "where": "main.rs"
+ },
+ {
+  "en": "Open settings",
+  "ja": "設定を開く",
+  "pt": "Abrir configurações",
+  "where": "main.rs"
+ },
+ {
+  "en": "Command",
+  "ja": "コマンド",
+  "pt": "Comando",
+  "where": "main.rs"
+ },
+ {
+  "en": "Artwork · {}",
+  "ja": "作品 · {}",
+  "pt": "Obra · {}",
+  "where": "main.rs"
+ },
+ {
+  "en": "Material · {}",
+  "ja": "素材 · {}",
+  "pt": "Material · {}",
+  "where": "main.rs"
+ },
+ {
+  "en": "Type a command, artwork or material…",
+  "ja": "コマンド・作品・素材を入力…",
+  "pt": "Digite um comando, obra ou material…",
+  "where": "main.rs"
+ },
+ {
+  "en": "Nothing found",
+  "ja": "見つかりませんでした",
+  "pt": "Nada encontrado",
+  "where": "main.rs"
+ },
+ {
+  "en": "↑↓ move · Enter open · Esc close",
+  "ja": "↑↓ 移動 · Enter 開く · Esc 閉じる",
+  "pt": "↑↓ navegar · Enter abrir · Esc fechar",
+  "where": "main.rs"
+ },
+ {
+  "en": "Edited {}",
+  "ja": "編集 {}",
+  "pt": "Editado {}",
+  "where": "main.rs"
+ },
+ {
+  "en": "Reset view",
+  "ja": "表示をリセット",
+  "pt": "Redefinir vista",
+  "where": "main.rs"
+ },
+ {
+  "en": "Stop turning",
+  "ja": "回転を止める",
+  "pt": "Parar giro",
+  "where": "main.rs"
+ },
+ {
+  "en": "Turn slowly",
+  "ja": "ゆっくり回す",
+  "pt": "Girar devagar",
+  "where": "main.rs"
+ },
+ {
+  "en": "Swap up axis",
+  "ja": "上方向を切り替え",
+  "pt": "Trocar eixo",
+  "where": "main.rs"
+ },
+ {
+  "en": "For files saved with Z pointing up (Blender, 3D printing)",
+  "ja": "Zが上のファイル用（Blender・3Dプリントなど）",
+  "pt": "Para arquivos salvos com Z para cima (Blender, impressão 3D)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Hide mesh",
+  "ja": "メッシュを隠す",
+  "pt": "Ocultar malha",
+  "where": "main.rs"
+ },
+ {
+  "en": "Show mesh",
+  "ja": "メッシュを表示",
+  "pt": "Mostrar malha",
+  "where": "main.rs"
+ },
+ {
+  "en": "Open 3D file",
+  "ja": "3Dファイルを開く",
+  "pt": "Abrir arquivo 3D",
+  "where": "main.rs"
+ },
+ {
+  "en": "Could not open this 3D file: {}",
+  "ja": "この3Dファイルを開けませんでした：{}",
+  "pt": "Não deu para abrir este arquivo 3D: {}",
+  "where": "main.rs"
+ },
+ {
+  "en": "Drop a .glb, .gltf, .obj or .stl file to see it in 3D",
+  "ja": ".glb・.gltf・.obj・.stl をドロップすると3Dで見られます",
+  "pt": "Solte um arquivo .glb, .gltf, .obj ou .stl para ver em 3D",
+  "where": "main.rs"
+ },
+ {
+  "en": "Drop to see it in 3D",
+  "ja": "ドロップして3Dで表示",
+  "pt": "Solte para ver em 3D",
+  "where": "main.rs"
+ },
+ {
+  "en": "Everywhere",
+  "ja": "どこでも",
+  "pt": "Em qualquer lugar",
+  "where": "main.rs"
+ },
+ {
+  "en": "Search artwork, materials and commands",
+  "ja": "作品・素材・コマンドを検索",
+  "pt": "Buscar obras, materiais e comandos",
+  "where": "main.rs"
+ },
+ {
+  "en": "Show this sheet",
+  "ja": "この一覧を表示",
+  "pt": "Mostrar esta lista",
+  "where": "main.rs"
+ },
+ {
+  "en": "Close a panel or dialog",
+  "ja": "パネルやダイアログを閉じる",
+  "pt": "Fechar painel ou janela",
+  "where": "main.rs"
+ },
+ {
+  "en": "Select everything shown",
+  "ja": "表示中をすべて選択",
+  "pt": "Selecionar tudo o que aparece",
+  "where": "main.rs"
+ },
+ {
+  "en": "Click to add a range",
+  "ja": "クリックで範囲を追加",
+  "pt": "Clique para somar um intervalo",
+  "where": "main.rs"
+ },
+ {
+  "en": "Click to add or remove one",
+  "ja": "クリックで1つ追加・解除",
+  "pt": "Clique para somar ou tirar um",
+  "where": "main.rs"
+ },
+ {
+  "en": "Preview in 3D",
+  "ja": "3Dでプレビュー",
+  "pt": "Ver em 3D",
+  "where": "main.rs"
+ },
+ {
+  "en": "Hide from Hub",
+  "ja": "Hubで非表示",
+  "pt": "Ocultar do Hub",
+  "where": "main.rs"
+ },
+ {
+  "en": "3D preview",
+  "ja": "3Dプレビュー",
+  "pt": "Prévia 3D",
+  "where": "main.rs"
+ },
+ {
+  "en": "Drag",
+  "ja": "ドラッグ",
+  "pt": "Arrastar",
+  "where": "main.rs"
+ },
+ {
+  "en": "Turn the artwork",
+  "ja": "作品を回す",
+  "pt": "Girar a obra",
+  "where": "main.rs"
+ },
+ {
+  "en": "Wheel",
+  "ja": "ホイール",
+  "pt": "Roda",
+  "where": "main.rs"
+ },
+ {
+  "en": "Zoom",
+  "ja": "ズーム",
+  "pt": "Zoom",
+  "where": "main.rs"
+ },
+ {
+  "en": "Double-click",
+  "ja": "ダブルクリック",
+  "pt": "Duplo clique",
+  "where": "main.rs"
+ },
+ {
+  "en": "Back to the front view",
+  "ja": "正面に戻す",
+  "pt": "Voltar à vista de frente",
+  "where": "main.rs"
+ },
+ {
+  "en": "Keyboard shortcuts",
+  "ja": "キーボードショートカット",
+  "pt": "Atalhos de teclado",
+  "where": "main.rs"
+ },
+ {
+  "en": "{} artwork(s) hidden from the Hub — no files were deleted",
+  "ja": "{}件をHubで非表示にしました（ファイルは削除していません）",
+  "pt": "{} obra(s) ocultada(s) do Hub — os arquivos não foram apagados",
+  "where": "main.rs"
+ },
+ {
+  "en": "{} new material(s) installed — ready to use",
+  "ja": "新しい素材が{}件インストールされました",
+  "pt": "{} material(is) novo(s) instalado(s) — pronto(s) para usar",
+  "where": "main.rs"
+ },
+ {
+  "en": "{} new artwork(s) found",
+  "ja": "新しい作品が{}件見つかりました",
+  "pt": "{} obra(s) nova(s) encontrada(s)",
+  "where": "main.rs"
+ },
+ {
+  "en": "Update",
+  "ja": "アップデート",
+  "pt": "Atualização",
+  "where": "main.rs"
+ },
+ {
+  "en": "Event",
+  "ja": "イベント",
+  "pt": "Evento",
+  "where": "main.rs"
+ },
+ {
+  "en": "Open a 3D model",
+  "ja": "3Dモデルを開く",
+  "pt": "Abrir modelo 3D",
+  "where": "model3d.rs"
+ },
+ {
+  "en": "{} · {} artworks · {} drawing",
+  "ja": "{} · 作品{}点 · 描画 {}",
+  "pt": "{} · {} obras · {} desenhando",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Opens Clip Studio Paint",
+  "ja": "CLIP STUDIO PAINTを開く",
+  "pt": "Abre o Clip Studio Paint",
+  "where": "pages.rs"
+ },
+ {
+  "en": "All projects",
+  "ja": "すべてのプロジェクト",
+  "pt": "Todos os projetos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "On this PC and in the cloud",
+  "ja": "このPCとクラウド",
+  "pt": "Neste PC e na nuvem",
+  "where": "pages.rs"
+ },
+ {
+  "en": "My brushes",
+  "ja": "マイブラシ",
+  "pt": "Meus pincéis",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Instant search",
+  "ja": "すぐに検索",
+  "pt": "Busca instantânea",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Clip Studio Assets",
+  "ja": "CLIP STUDIO ASSETS",
+  "pt": "Clip Studio Assets",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Live picks from the community",
+  "ja": "コミュニティの人気素材",
+  "pt": "Destaques da comunidade",
+  "where": "pages.rs"
+ },
+ {
+  "en": "artworks",
+  "ja": "作品",
+  "pt": "obras",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} synced",
+  "ja": "{}点 同期済み",
+  "pt": "{} sincronizadas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "drawing",
+  "ja": "描画時間",
+  "pt": "desenhando",
+  "where": "pages.rs"
+ },
+ {
+  "en": "time tracked by Paint",
+  "ja": "PAINTが記録した時間",
+  "pt": "tempo registrado pelo Paint",
+  "where": "pages.rs"
+ },
+ {
+  "en": "materials",
+  "ja": "素材",
+  "pt": "materiais",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} brushes",
+  "ja": "ブラシ {}点",
+  "pt": "{} pincéis",
+  "where": "pages.rs"
+ },
+ {
+  "en": "of cloud",
+  "ja": "クラウド使用",
+  "pt": "da nuvem",
+  "where": "pages.rs"
+ },
+ {
+  "en": "4.66 GB of 10 GB",
+  "ja": "4.66 GB / 10 GB",
+  "pt": "4,66 GB de 10 GB",
+  "where": "pages.rs"
+ },
+ {
+  "en": "PICK UP WHERE YOU LEFT OFF",
+  "ja": "前回の続きから",
+  "pt": "CONTINUAR DE ONDE PAROU",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} of work",
+  "ja": "作業時間 {}",
+  "pt": "{} de trabalho",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Synced to the cloud",
+  "ja": "クラウドと同期済み",
+  "pt": "Sincronizado com a nuvem",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Continue in Paint",
+  "ja": "PAINTで続ける",
+  "pt": "Continuar no Paint",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Recent",
+  "ja": "最近",
+  "pt": "Recentes",
+  "where": "pages.rs"
+ },
+ {
+  "en": "See all →",
+  "ja": "すべて見る →",
+  "pt": "Ver todos →",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Drawing activity",
+  "ja": "制作のアクティビティ",
+  "pt": "Atividade de desenho",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Days you created or edited an artwork · last 26 weeks",
+  "ja": "作品を作成・編集した日 · 直近26週",
+  "pt": "Dias em que você criou ou editou uma obra · últimas 26 semanas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "active days",
+  "ja": "活動日",
+  "pt": "dias ativos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "day streak",
+  "ja": "日連続",
+  "pt": "dias seguidos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "most in one day",
+  "ja": "1日の最多",
+  "pt": "máximo em um dia",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} artworks",
+  "ja": "{}点",
+  "pt": "{} obras",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Where your time went",
+  "ja": "時間の使い道",
+  "pt": "Onde seu tempo foi",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Artworks with the most drawing hours",
+  "ja": "描画時間が長い作品",
+  "pt": "Obras com mais horas de desenho",
+  "where": "pages.rs"
+ },
+ {
+  "en": "News",
+  "ja": "お知らせ",
+  "pt": "Novidades",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Summary — the full list is under the bell",
+  "ja": "概要 — すべてはベルから",
+  "pt": "Resumo — o completo fica no sino",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Your .clip artworks — on this PC and in the cloud, in one place",
+  "ja": ".clipの作品を、このPCもクラウドもひとつの場所に",
+  "pt": "Suas obras .clip — neste PC e na nuvem, num só lugar",
+  "where": "pages.rs"
+ },
+ {
+  "en": "This PC",
+  "ja": "このPC",
+  "pt": "Neste PC",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Cloud",
+  "ja": "クラウド",
+  "pt": "Nuvem",
+  "where": "pages.rs"
+ },
+ {
+  "en": "COLLECTIONS",
+  "ja": "コレクション",
+  "pt": "COLEÇÕES",
+  "where": "pages.rs"
+ },
+ {
+  "en": "All artworks",
+  "ja": "すべての作品",
+  "pt": "Todas as obras",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Last 7 days",
+  "ja": "過去7日間",
+  "pt": "Últimos 7 dias",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Favorites",
+  "ja": "お気に入り",
+  "pt": "Favoritas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Team",
+  "ja": "チーム",
+  "pt": "Em equipe",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Hidden in Hub",
+  "ja": "Hubで非表示",
+  "pt": "Ocultas no Hub",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Where they are",
+  "ja": "保存場所",
+  "pt": "Onde estão",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Only on this PC",
+  "ja": "このPCのみ",
+  "pt": "Só neste PC",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Synced",
+  "ja": "同期済み",
+  "pt": "Sincronizadas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Filter by name…",
+  "ja": "名前で絞り込み…",
+  "pt": "Filtrar por nome…",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Name",
+  "ja": "名前",
+  "pt": "Nome",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Most hours",
+  "ja": "時間が長い順",
+  "pt": "Mais horas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Grid",
+  "ja": "グリッド",
+  "pt": "Grade",
+  "where": "pages.rs"
+ },
+ {
+  "en": "List",
+  "ja": "リスト",
+  "pt": "Lista",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Thumbnail size",
+  "ja": "サムネイルのサイズ",
+  "pt": "Tamanho das miniaturas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} artworks · drag on the background to select several · Ctrl/Shift+click · double-click opens in Paint",
+  "ja": "作品{}点 · 背景をドラッグして複数選択 · Ctrl/Shift+クリック · ダブルクリックでPAINTで開く",
+  "pt": "{} obras · arraste no fundo para selecionar várias · Ctrl/Shift+clique · duplo clique abre no Paint",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} of {} selected · F2 renames · Del hides · Esc clears",
+  "ja": "{} / {}件選択 · F2 名前変更 · Del 非表示 · Esc 解除",
+  "pt": "{} de {} selecionadas · F2 renomeia · Del oculta · Esc limpa",
+  "where": "pages.rs"
+ },
+ {
+  "en": "No artwork here yet",
+  "ja": "まだ作品がありません",
+  "pt": "Nenhuma obra aqui ainda",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Nothing with that name",
+  "ja": "その名前の作品はありません",
+  "pt": "Nada com esse nome",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Change the collection or location above, or create a new canvas.",
+  "ja": "上のコレクションや保存場所を切り替えるか、新規キャンバスを作成してください。",
+  "pt": "Troque a coleção ou o local acima, ou crie uma nova tela.",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Open in Paint",
+  "ja": "PAINTで開く",
+  "pt": "Abrir no Paint",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Remove from favorites",
+  "ja": "お気に入りから外す",
+  "pt": "Remover dos favoritos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Favorite",
+  "ja": "お気に入り",
+  "pt": "Favoritar",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Rename in Hub (F2)",
+  "ja": "Hubで名前を変更 (F2)",
+  "pt": "Renomear no Hub (F2)",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Preview in 3D (Space)",
+  "ja": "3Dでプレビュー (Space)",
+  "pt": "Ver em 3D (Espaço)",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Hide from Hub (Del)",
+  "ja": "Hubで非表示 (Del)",
+  "pt": "Ocultar do Hub (Del)",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Removed from favorites",
+  "ja": "お気に入りから外しました",
+  "pt": "Removido dos favoritos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Added to favorites",
+  "ja": "お気に入りに追加しました",
+  "pt": "Adicionado aos favoritos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Restored in Hub",
+  "ja": "Hubに戻しました",
+  "pt": "Restaurado no Hub",
+  "where": "pages.rs"
+ },
+ {
+  "en": "selected",
+  "ja": "件選択",
+  "pt": "selecionada",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Rename",
+  "ja": "名前を変更",
+  "pt": "Renomear",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Folder",
+  "ja": "フォルダー",
+  "pt": "Pasta",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Restore",
+  "ja": "戻す",
+  "pt": "Restaurar",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Hide",
+  "ja": "非表示",
+  "pt": "Ocultar",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Clear selection (Esc)",
+  "ja": "選択を解除 (Esc)",
+  "pt": "Limpar seleção (Esc)",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Installed brushes, images, 3D and poses — all searchable",
+  "ja": "インストール済みのブラシ・画像・3D・ポーズをまとめて検索",
+  "pt": "Pincéis, imagens, 3D e poses instalados — tudo pesquisável",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Get more on Assets",
+  "ja": "ASSETSで探す",
+  "pt": "Baixar mais no Assets",
+  "where": "pages.rs"
+ },
+ {
+  "en": ".glb, .gltf, .obj or .stl — or drop the file on the window",
+  "ja": ".glb・.gltf・.obj・.stl（ウィンドウにドロップしても開けます）",
+  "pt": ".glb, .gltf, .obj ou .stl — ou solte o arquivo na janela",
+  "where": "pages.rs"
+ },
+ {
+  "en": "TYPE",
+  "ja": "種類",
+  "pt": "TIPO",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Only ones I downloaded",
+  "ja": "ダウンロードしたものだけ",
+  "pt": "Só os que eu baixei",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Search by name or tag (e.g. leaves, ink, 3d)…",
+  "ja": "名前やタグで検索（例：葉、ink、3d）…",
+  "pt": "Buscar por nome ou tag (ex.: folhas, ink, 3d)…",
+  "where": "pages.rs"
+ },
+ {
+  "en": "{} items",
+  "ja": "{}件",
+  "pt": "{} itens",
+  "where": "pages.rs"
+ },
+ {
+  "en": "in {} µs",
+  "ja": "{} µsで検索",
+  "pt": "em {} µs",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Downloaded by you",
+  "ja": "ダウンロードした素材",
+  "pt": "Baixado por você",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Included with Clip Studio",
+  "ja": "CLIP STUDIOに付属",
+  "pt": "Incluído com o Clip Studio",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Demo: would open the material’s folder",
+  "ja": "デモ：素材のフォルダーを開きます",
+  "pt": "Demonstração: abriria a pasta do material",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Use in Paint",
+  "ja": "PAINTで使う",
+  "pt": "Usar no Paint",
+  "where": "pages.rs"
+ },
+ {
+  "en": "In Paint: Materials palette → drag onto the canvas",
+  "ja": "PAINTの素材パレットからキャンバスへドラッグ",
+  "pt": "No Paint: janela Materiais → arraste para a tela",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Thumbnail only: Clip Studio keeps this model's 3D data encrypted",
+  "ja": "サムネイルのみ：この3DデータはCLIP STUDIOが暗号化しています",
+  "pt": "Só a miniatura: o Clip Studio guarda os dados 3D deste modelo criptografados",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Your profile",
+  "ja": "プロフィール",
+  "pt": "Seu perfil",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Edit profile",
+  "ja": "プロフィールを編集",
+  "pt": "Editar perfil",
+  "where": "pages.rs"
+ },
+ {
+  "en": "4.66 GB",
+  "ja": "4.66 GB",
+  "pt": "4,66 GB",
+  "where": "pages.rs"
+ },
+ {
+  "en": "of 10 GB",
+  "ja": "/ 10 GB",
+  "pt": "de 10 GB",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Points",
+  "ja": "ポイント",
+  "pt": "Pontos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Codes of 12–13 characters (tablets, stores, events). For a 30-digit serial number, use “I already have a license” inside Paint.",
+  "ja": "12〜13文字のコード（タブレット・ストア・イベント）。30桁のシリアルナンバーはPAINT内の「ライセンスをお持ちの方」から入力します。",
+  "pt": "Códigos de 12–13 caracteres (mesas digitalizadoras, lojas, eventos). Número de série de 30 dígitos: use “Eu já tenho uma licença” dentro do Paint.",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Activate on the official site",
+  "ja": "公式サイトでアクティベート",
+  "pt": "Ativar no site oficial",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Manage plans",
+  "ja": "プランを管理",
+  "pt": "Gerenciar planos",
+  "where": "pages.rs"
+ },
+ {
+  "en": "The Hub never stores or sends your code: activation happens on the official page.",
+  "ja": "Hubはコードを保存も送信もしません。アクティベートは公式ページで行います。",
+  "pt": "O Hub nunca guarda nem envia seu código: a ativação acontece na página oficial.",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Activity and community",
+  "ja": "アクティビティとコミュニティ",
+  "pt": "Atividade e comunidade",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Private messages",
+  "ja": "メッセージ",
+  "pt": "Mensagens privadas",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Manage teams",
+  "ja": "チームを管理",
+  "pt": "Gerenciar equipes",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Favorites on Assets and Tips",
+  "ja": "ASSETSとTIPSのお気に入り",
+  "pt": "Favoritos em Assets e Tips",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Sign out",
+  "ja": "ログアウト",
+  "pt": "Sair da conta",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Sign out in the official Clip Studio — the Hub keeps no sign-in",
+  "ja": "ログアウトは公式のCLIP STUDIOで行います。Hubはログイン情報を持ちません",
+  "pt": "Sair é feito no Clip Studio oficial — o Hub não guarda login",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Account data shown as a preview: the Hub does not read your credentials.",
+  "ja": "アカウント情報はプレビューです。Hubは認証情報を読み取りません。",
+  "pt": "Dados de conta exibidos como prévia: o Hub não lê suas credenciais.",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Good morning",
+  "ja": "おはようございます",
+  "pt": "Bom dia",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Good afternoon",
+  "ja": "こんにちは",
+  "pt": "Boa tarde",
+  "where": "pages.rs"
+ },
+ {
+  "en": "Good evening",
+  "ja": "こんばんは",
+  "pt": "Boa noite",
+  "where": "pages.rs"
+ },
+ {
+  "en": "vertices",
+  "ja": "頂点",
+  "pt": "vértices",
+  "where": "preview3d.rs"
+ },
+ {
+  "en": "triangles",
+  "ja": "三角形",
+  "pt": "triângulos",
+  "where": "preview3d.rs"
+ },
+ {
+  "en": "Drag to turn · scroll to zoom · double-click to reset",
+  "ja": "ドラッグで回転 · スクロールでズーム · ダブルクリックでリセット",
+  "pt": "Arraste para girar · role para zoom · duplo clique para voltar",
+  "where": "preview3d.rs"
+ }
+]
