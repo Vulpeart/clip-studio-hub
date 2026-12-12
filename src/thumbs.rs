@@ -54,6 +54,7 @@ impl Thumbs {
                     Thumb::File(p) => decode(&p),
                     Thumb::Web(url) => crate::web::fetch_image(&url).and_then(|p| decode(&p)),
                     Thumb::Demo(seed, style) => Some(procedural(seed, style)),
+                    Thumb::Local(p) => crate::localfiles::thumbnail(&p, MAX_PX.load(std::sync::atomic::Ordering::Relaxed)),
                     Thumb::None => None,
                 };
                 if img.is_none() {

@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Karya dengan jam melukis terbanyak",
   "News": "Berita",
   "Summary — the full list is under the bell": "Ringkasan — senarai penuh ada di bawah loceng",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Karya .clip anda — pada PC ini dan di awan, di satu tempat",
   "This PC": "PC ini",
   "Cloud": "Awan",
   "COLLECTIONS": "KOLEKSI",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj atau .stl — atau lepaskan fail pada tetingkap",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Imej kecil sahaja: Clip Studio menyimpan data 3D model ini dalam bentuk disulitkan",
   "vertices": "bucu",
-  "triangles": "segi tiga"
+  "triangles": "segi tiga",
+  "Choose a folder with your artwork": "Pilih folder dengan karya seni anda",
+  "Folders with artwork": "Folder karya seni",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Projek juga menyenaraikan fail .clip dan .psd dalam folder ini. Hub hanya membacanya.",
+  "Remove": "Alih keluar",
+  "Add folder": "Tambah folder",
+  "Scan again": "Imbas semula",
+  "Reading files…": "Membaca fail…",
+  "{} files found": "{} fail ditemui",
+  "{} layers": "{} lapisan",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Karya .clip dan .psd anda — pada PC ini dan di awan, di satu tempat"
 }

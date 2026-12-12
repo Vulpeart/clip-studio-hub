@@ -510,6 +510,12 @@
   "where": "i18n.rs"
  },
  {
+  "en": "Choose a folder with your artwork",
+  "ja": "作品のあるフォルダーを選択",
+  "pt": "Escolha uma pasta com as suas obras",
+  "where": "localfiles.rs"
+ },
+ {
   "en": "Demo: would open “{}” in Clip Studio Paint",
   "ja": "デモ：CLIP STUDIO PAINTで「{}」を開きます",
   "pt": "Demonstração: abriria “{}” no Clip Studio Paint",
@@ -753,6 +759,48 @@
   "en": "Search languages",
   "ja": "言語を検索",
   "pt": "Buscar idioma",
+  "where": "main.rs"
+ },
+ {
+  "en": "Folders with artwork",
+  "ja": "作品フォルダー",
+  "pt": "Pastas com obras",
+  "where": "main.rs"
+ },
+ {
+  "en": "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.",
+  "ja": "これらのフォルダーの .clip と .psd もプロジェクトに表示します。Hubは読み取るだけです。",
+  "pt": "Projetos também mostra os arquivos .clip e .psd destas pastas. O Hub só lê os arquivos.",
+  "where": "main.rs"
+ },
+ {
+  "en": "Remove",
+  "ja": "削除",
+  "pt": "Remover",
+  "where": "main.rs"
+ },
+ {
+  "en": "Add folder",
+  "ja": "フォルダーを追加",
+  "pt": "Adicionar pasta",
+  "where": "main.rs"
+ },
+ {
+  "en": "Scan again",
+  "ja": "再スキャン",
+  "pt": "Procurar de novo",
+  "where": "main.rs"
+ },
+ {
+  "en": "Reading files…",
+  "ja": "ファイルを読み込み中…",
+  "pt": "Lendo arquivos…",
+  "where": "main.rs"
+ },
+ {
+  "en": "{} files found",
+  "ja": "{}件のファイル",
+  "pt": "{} arquivos encontrados",
   "where": "main.rs"
  },
  {
@@ -1410,6 +1458,12 @@
   "where": "pages.rs"
  },
  {
+  "en": "{} layers",
+  "ja": "{}レイヤー",
+  "pt": "{} camadas",
+  "where": "pages.rs"
+ },
+ {
   "en": "Where your time went",
   "ja": "時間の使い道",
   "pt": "Onde seu tempo foi",
@@ -1434,9 +1488,9 @@
   "where": "pages.rs"
  },
  {
-  "en": "Your .clip artworks — on this PC and in the cloud, in one place",
-  "ja": ".clipの作品を、このPCもクラウドもひとつの場所に",
-  "pt": "Suas obras .clip — neste PC e na nuvem, num só lugar",
+  "en": "Your .clip and .psd artworks — on this PC and in the cloud, in one place",
+  "ja": ".clip と .psd の作品を、このPCもクラウドもひとつの場所に",
+  "pt": "Suas obras .clip e .psd — neste PC e na nuvem, num só lugar",
   "where": "pages.rs"
  },
  {

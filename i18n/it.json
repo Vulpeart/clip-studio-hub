@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Opere con più ore di disegno",
   "News": "Novità",
   "Summary — the full list is under the bell": "Riepilogo: l'elenco completo è sotto la campanella",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Le tue opere .clip: su questo PC e nel cloud, in un unico posto",
   "This PC": "Questo PC",
   "Cloud": "Cloud",
   "COLLECTIONS": "RACCOLTE",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj o .stl — oppure trascina il file sulla finestra",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Solo miniatura: Clip Studio conserva cifrati i dati 3D di questo modello",
   "vertices": "vertici",
-  "triangles": "triangoli"
+  "triangles": "triangoli",
+  "Choose a folder with your artwork": "Scegli una cartella con i tuoi disegni",
+  "Folders with artwork": "Cartelle con i disegni",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Progetti elenca anche i file .clip e .psd in queste cartelle. L'Hub li legge soltanto.",
+  "Remove": "Rimuovi",
+  "Add folder": "Aggiungi cartella",
+  "Scan again": "Scansiona di nuovo",
+  "Reading files…": "Lettura dei file…",
+  "{} files found": "{} file trovati",
+  "{} layers": "{} livelli",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "I tuoi lavori .clip e .psd, su questo PC e nel cloud, in un unico posto"
 }

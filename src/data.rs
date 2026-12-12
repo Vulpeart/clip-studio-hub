@@ -32,6 +32,8 @@ pub enum Thumb {
     Demo(u64, u8), // seed, style
     /// remote image (CLIP STUDIO ASSETS), downloaded once into the disk cache
     Web(String),
+    /// a .clip or .psd file in one of the user's folders (preview read from the file)
+    Local(PathBuf),
     None,
 }
 
@@ -490,6 +492,10 @@ pub struct HubState {
     pub reduce_motion: bool,
     /// materials starred in the Hub (kept locally, works offline)
     pub assets_saved: Vec<crate::web::Card>,
+    /// folders whose .clip and .psd files appear in Projects (read only)
+    pub folders: Vec<String>,
+    /// false until the folder list was set up once (then D:\ is suggested if it exists)
+    pub folders_chosen: bool,
 }
 
 pub fn state_path() -> PathBuf {

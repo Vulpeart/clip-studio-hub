@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Kunstwerken met de meeste tekenuren",
   "News": "Nieuws",
   "Summary — the full list is under the bell": "Samenvatting — de volledige lijst staat onder de bel",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Je .clip-kunstwerken — op deze pc en in de cloud, op één plek",
   "This PC": "Deze pc",
   "Cloud": "Cloud",
   "COLLECTIONS": "COLLECTIES",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj of .stl — of sleep het bestand naar het venster",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Alleen miniatuur: Clip Studio bewaart de 3D-gegevens van dit model versleuteld",
   "vertices": "hoekpunten",
-  "triangles": "driehoeken"
+  "triangles": "driehoeken",
+  "Choose a folder with your artwork": "Kies een map met je tekeningen",
+  "Folders with artwork": "Mappen met tekeningen",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Projecten toont ook de .clip- en .psd-bestanden in deze mappen. De Hub leest ze alleen.",
+  "Remove": "Verwijderen",
+  "Add folder": "Map toevoegen",
+  "Scan again": "Opnieuw scannen",
+  "Reading files…": "Bestanden lezen…",
+  "{} files found": "{} bestanden gevonden",
+  "{} layers": "{} lagen",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Je .clip- en .psd-werken, op deze pc en in de cloud, op één plek"
 }

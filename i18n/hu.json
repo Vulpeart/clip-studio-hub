@@ -235,7 +235,6 @@
   "Artworks with the most drawing hours": "A legtöbb rajzolási órát felhalmozó művek",
   "News": "Hírek",
   "Summary — the full list is under the bell": "Összefoglaló — a teljes lista a harang alatt van",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "A .clip műveid — ezen a gépen és a felhőben, egy helyen",
   "This PC": "Ez a gép",
   "Cloud": "Felhő",
   "COLLECTIONS": "GYŰJTEMÉNYEK",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj vagy .stl — vagy húzd a fájlt az ablakra",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Csak miniatűr: a Clip Studio titkosítva tárolja a modell 3D adatait",
   "vertices": "csúcspont",
-  "triangles": "háromszög"
+  "triangles": "háromszög",
+  "Choose a folder with your artwork": "Válaszd ki az alkotásaidat tartalmazó mappát",
+  "Folders with artwork": "Alkotásmappák",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "A Projektek ezeknek a mappáknak a .clip és .psd fájljait is listázza. A Hub csak olvassa őket.",
+  "Remove": "Eltávolítás",
+  "Add folder": "Mappa hozzáadása",
+  "Scan again": "Újraolvasás",
+  "Reading files…": "Fájlok beolvasása…",
+  "{} files found": "{} fájl található",
+  "{} layers": "{} réteg",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "A .clip és .psd alkotásaid — ezen a gépen és a felhőben, egy helyen"
 }

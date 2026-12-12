@@ -235,7 +235,6 @@
   "Artworks with the most drawing hours": "Έργα με τις περισσότερες ώρες σχεδίασης",
   "News": "Νέα",
   "Summary — the full list is under the bell": "Σύνοψη — ο πλήρης κατάλογος βρίσκεται κάτω από το κουδούνι",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Τα έργα σας .clip — σε αυτόν τον υπολογιστή και στο cloud, σε ένα σημείο",
   "This PC": "Αυτός ο υπολογιστής",
   "Cloud": "Cloud",
   "COLLECTIONS": "ΣΥΛΛΟΓΕΣ",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj ή .stl — ή αφήστε το αρχείο στο παράθυρο",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Μόνο μικρογραφία: το Clip Studio κρατά κρυπτογραφημένα τα δεδομένα 3D αυτού του μοντέλου",
   "vertices": "κορυφές",
-  "triangles": "τρίγωνα"
+  "triangles": "τρίγωνα",
+  "Choose a folder with your artwork": "Επιλέξτε φάκελο με τα έργα σας",
+  "Folders with artwork": "Φάκελοι με έργα",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Τα Έργα εμφανίζουν επίσης τα αρχεία .clip και .psd αυτών των φακέλων. Το Hub απλώς τα διαβάζει.",
+  "Remove": "Αφαίρεση",
+  "Add folder": "Προσθήκη φακέλου",
+  "Scan again": "Νέα σάρωση",
+  "Reading files…": "Ανάγνωση αρχείων…",
+  "{} files found": "Βρέθηκαν {} αρχεία",
+  "{} layers": "{} επίπεδα",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Τα έργα σας .clip και .psd — σε αυτόν τον υπολογιστή και στο cloud, σε ένα μέρος"
 }

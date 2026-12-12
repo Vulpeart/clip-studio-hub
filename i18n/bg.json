@@ -235,7 +235,6 @@
   "Artworks with the most drawing hours": "Творби с най-много часове рисуване",
   "News": "Новини",
   "Summary — the full list is under the bell": "Обобщение — пълният списък е под камбанката",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Вашите .clip творби — на този компютър и в облака, на едно място",
   "This PC": "Този компютър",
   "Cloud": "Облак",
   "COLLECTIONS": "КОЛЕКЦИИ",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj или .stl — или пуснете файла върху прозореца",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Само миниатюра: Clip Studio пази 3D данните на този модел криптирани",
   "vertices": "върхове",
-  "triangles": "триъгълници"
+  "triangles": "триъгълници",
+  "Choose a folder with your artwork": "Изберете папка с вашите творби",
+  "Folders with artwork": "Папки с творби",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Проектите показват и .clip и .psd файловете в тези папки. Hub само ги чете.",
+  "Remove": "Премахване",
+  "Add folder": "Добавяне на папка",
+  "Scan again": "Сканиране отново",
+  "Reading files…": "Четене на файлове…",
+  "{} files found": "Намерени са {} файла",
+  "{} layers": "{} слоя",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Вашите .clip и .psd творби — на този компютър и в облака, на едно място"
 }

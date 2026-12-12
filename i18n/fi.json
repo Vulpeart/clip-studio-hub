@@ -235,7 +235,6 @@
   "Artworks with the most drawing hours": "Teokset, joihin on kulunut eniten piirtotunteja",
   "News": "Uutiset",
   "Summary — the full list is under the bell": "Yhteenveto — koko lista on kellon alla",
-  "Your .clip artworks — on this PC and in the cloud, in one place": ".clip-teoksesi — tällä tietokoneella ja pilvessä, yhdessä paikassa",
   "This PC": "Tämä tietokone",
   "Cloud": "Pilvi",
   "COLLECTIONS": "KOKOELMAT",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj tai .stl — tai pudota tiedosto ikkunaan",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Vain pikkukuva: Clip Studio pitää tämän mallin 3D-tiedot salattuina",
   "vertices": "kärkeä",
-  "triangles": "kolmiota"
+  "triangles": "kolmiota",
+  "Choose a folder with your artwork": "Valitse kansio, jossa on teoksesi",
+  "Folders with artwork": "Teoskansiot",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Projektit-näkymä listaa myös näiden kansioiden .clip- ja .psd-tiedostot. Hub vain lukee ne.",
+  "Remove": "Poista",
+  "Add folder": "Lisää kansio",
+  "Scan again": "Skannaa uudelleen",
+  "Reading files…": "Luetaan tiedostoja…",
+  "{} files found": "{} tiedostoa löytyi",
+  "{} layers": "{} tasoa",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Sinun .clip- ja .psd-teoksesi — tällä tietokoneella ja pilvessä, yhdessä paikassa"
 }

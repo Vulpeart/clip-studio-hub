@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "그린 시간이 가장 긴 작품",
   "News": "소식",
   "Summary — the full list is under the bell": "요약 — 전체 목록은 벨 아이콘에서",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "내 .clip 작품을 이 PC와 클라우드 구분 없이 한곳에서",
   "This PC": "이 PC",
   "Cloud": "클라우드",
   "COLLECTIONS": "컬렉션",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj 또는 .stl — 파일을 창에 끌어다 놓아도 됩니다",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "섬네일만 표시: Clip Studio가 이 모델의 3D 데이터를 암호화해 보관합니다",
   "vertices": "꼭짓점",
-  "triangles": "삼각형"
+  "triangles": "삼각형",
+  "Choose a folder with your artwork": "작품이 있는 폴더를 선택하세요",
+  "Folders with artwork": "작품 폴더",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "프로젝트에는 이 폴더들의 .clip 및 .psd 파일도 표시됩니다. Hub는 파일을 읽기만 합니다.",
+  "Remove": "제거",
+  "Add folder": "폴더 추가",
+  "Scan again": "다시 검색",
+  "Reading files…": "파일 읽는 중…",
+  "{} files found": "파일 {}개 발견",
+  "{} layers": "레이어 {}개",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "이 PC와 클라우드에 있는 .clip, .psd 작품을 한곳에서"
 }

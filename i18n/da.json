@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Værker med flest tegnetimer",
   "News": "Nyheder",
   "Summary — the full list is under the bell": "Oversigt – hele listen findes under klokken",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Dine .clip-værker – på denne pc og i skyen, samlet ét sted",
   "This PC": "Denne pc",
   "Cloud": "Sky",
   "COLLECTIONS": "SAMLINGER",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj eller .stl — eller slip filen på vinduet",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Kun miniature: Clip Studio holder denne models 3D-data krypteret",
   "vertices": "hjørnepunkter",
-  "triangles": "trekanter"
+  "triangles": "trekanter",
+  "Choose a folder with your artwork": "Vælg en mappe med dine værker",
+  "Folders with artwork": "Mapper med værker",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Projekter viser også .clip- og .psd-filerne i disse mapper. Hub læser dem kun.",
+  "Remove": "Fjern",
+  "Add folder": "Tilføj mappe",
+  "Scan again": "Scan igen",
+  "Reading files…": "Læser filer…",
+  "{} files found": "{} filer fundet",
+  "{} layers": "{} lag",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Dine .clip- og .psd-værker — på denne pc og i skyen, samlet ét sted"
 }

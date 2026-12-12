@@ -6,6 +6,7 @@ mod assets;
 mod data;
 mod disk;
 mod i18n;
+mod localfiles;
 mod model3d;
 mod preview3d;
 mod icons;
@@ -20,7 +21,7 @@ use data::*;
 use i18n::*;
 use egui::{Align2, Color32, CursorIcon, Id, Pos2, Rect, Sense, Stroke, StrokeKind, Vec2};
 use icons::Icon;
-use std::collections::HashSet;
+use std::collections::{HashMap, HashSet};
 use std::path::PathBuf;
 use std::time::Instant;
 use theme::*;
@@ -125,6 +126,11 @@ pub struct App {
     feed_lang: String,
     lang_filter: String,
     pub p3d: Option<preview3d::Preview3d>,
+    /// .clip / .psd files found in the user's folders, merged into the project list
+    files: Vec<data::Doc>,
+    pub file_info: HashMap<String, localfiles::FileInfo>,
+    files_rx: Option<std::sync::mpsc::Receiver<FilesMsg>>,
+    picked_folder: std::sync::Arc<Mutex<Option<PathBuf>>>,
     /// a 3D file passed on the command line ("Open with"), opened on the first frame
     pub model_arg: Option<PathBuf>,
     model_arg_done: bool,
@@ -245,6 +251,12 @@ fn start_paint_watch(ctx: &egui::Context) {
         }
         std::thread::sleep(Duration::from_secs(3));
     });
+}
+
+enum FilesMsg {
+    Docs(Vec<data::Doc>),
+    Info(String, localfiles::FileInfo),
+    Done,
 }
 
 /// Threads that belong to this process right now.
@@ -376,6 +388,10 @@ impl App {
             feed_lang: String::new(),
             lang_filter: String::new(),
             p3d: None,
+            files: vec![],
+            file_info: HashMap::new(),
+            files_rx: None,
+            picked_folder: Default::default(),
             model_arg: None,
             model_arg_done: false,
             picked: Default::default(),
@@ -398,6 +414,20 @@ impl App {
             if let Some(i) = app.cat.notes.iter().position(|n| n.unread) {
                 app.toast = Some((i, 0.9));
             }
+        }
+        if !app.demo {
+            // first run: suggest D:\ when it exists (the usual place for an artwork drive)
+            if !app.st.folders_chosen {
+                app.st.folders_chosen = true;
+                if std::path::Path::new("D:\\").is_dir() {
+                    app.st.folders.push("D:\\".into());
+                }
+                // capture runs use a blank state and must not overwrite the user's settings
+                if app.auto.is_none() {
+                    app.st.save();
+                }
+            }
+            app.scan_folders(ctx);
         }
         app
     }
@@ -1028,6 +1058,52 @@ impl App {
             });
             ui.add_space(10.0);
             card(ui, |ui| {
+                heading(ui, tr("Folders with artwork", "作品フォルダー", "Pastas com obras"), Some(tr("Projects also lists the .clip and .psd files in these folders. The Hub only reads them.", "これらのフォルダーの .clip と .psd もプロジェクトに表示します。Hubは読み取るだけです。", "Projetos também mostra os arquivos .clip e .psd destas pastas. O Hub só lê os arquivos.")));
+                ui.add_space(4.0);
+                let mut remove = None;
+                for (k, f) in self.st.folders.iter().enumerate() {
+                    ui.horizontal(|ui| {
+                        icons::draw(ui.painter(), ui.cursor().min + egui::vec2(9.0, 12.0), 15.0, Icon::Folder, TEXT_MID());
+                        ui.add_space(24.0);
+                        ui.label(egui::RichText::new(f).font(regular(13.5)).color(TEXT_HI()));
+                        ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                            if icon_button(ui, Icon::Close, tr("Remove", "削除", "Remover"), 26.0).clicked() {
+                                remove = Some(k);
+                            }
+                        });
+                    });
+                }
+                if let Some(k) = remove {
+                    self.st.folders.remove(k);
+                    self.st.save();
+                    self.scan_folders(ctx);
+                    if self.st.folders.is_empty() {
+                        self.files.clear();
+                        self.merge_files();
+                    }
+                }
+                let n = self.files.len();
+                ui.add_space(4.0);
+                ui.horizontal(|ui| {
+                    if button(ui, Some(Icon::Plus), tr("Add folder", "フォルダーを追加", "Adicionar pasta"), Btn::Secondary).clicked() {
+                        let slot = self.picked_folder.clone();
+                        let c = ctx.clone();
+                        localfiles::pick_folder(move |p| {
+                            if let Ok(mut s) = slot.lock() {
+                                *s = p;
+                            }
+                            c.request_repaint();
+                        });
+                    }
+                    if button(ui, Some(Icon::Search), tr("Scan again", "再スキャン", "Procurar de novo"), Btn::Ghost).clicked() {
+                        self.scan_folders(ctx);
+                    }
+                    let status = if self.files_rx.is_some() { tr("Reading files…", "ファイルを読み込み中…", "Lendo arquivos…").to_string() } else { fill(tr("{} files found", "{}件のファイル", "{} arquivos encontrados"), &[&fmt_int(n)]) };
+                    ui.label(egui::RichText::new(status).font(regular(12.5)).color(TEXT_LOW()));
+                });
+            });
+            ui.add_space(10.0);
+            card(ui, |ui| {
                 heading(ui, tr("Appearance", "外観", "Aparência"), Some(tr("Light or dark. System follows the Windows setting.", "ライトまたはダーク。システムはWindowsの設定に従います。", "Claro ou escuro. Sistema segue o Windows.")));
                 ui.add_space(4.0);
                 let mut ti = self.st.theme as usize;
@@ -1361,6 +1437,103 @@ impl App {
         self.p3d = Some(st);
     }
 
+    /// Looks for .clip / .psd files in the chosen folders on a background thread.
+    pub fn scan_folders(&mut self, ctx: &egui::Context) {
+        if self.demo {
+            return;
+        }
+        let roots: Vec<PathBuf> = self.st.folders.iter().map(PathBuf::from).collect();
+        let (tx, rx) = std::sync::mpsc::channel();
+        self.files_rx = Some(rx);
+        let ctx = ctx.clone();
+        let _ = std::thread::Builder::new().name("folder-scan".into()).spawn(move || {
+            let docs = localfiles::scan(&roots);
+            let paths: Vec<(String, PathBuf)> = docs.iter().filter_map(|d| Some((d.uuid.clone(), d.file.clone()?))).collect();
+            if tx.send(FilesMsg::Docs(docs)).is_err() {
+                return;
+            }
+            ctx.request_repaint();
+            // size, resolution and layers, file by file (only reads)
+            for (k, (id, p)) in paths.into_iter().enumerate() {
+                if let Some(info) = localfiles::info(&p) {
+                    if tx.send(FilesMsg::Info(id, info)).is_err() {
+                        return;
+                    }
+                }
+                if k % 8 == 7 {
+                    ctx.request_repaint();
+                }
+            }
+            let _ = tx.send(FilesMsg::Done);
+            ctx.request_repaint();
+        });
+    }
+
+    /// Catalog artworks plus folder files (a file already in the catalog is listed once).
+    fn merge_files(&mut self) {
+        self.cat.docs.retain(|d| !d.uuid.starts_with("file:"));
+        let key = |p: &PathBuf| p.to_string_lossy().to_lowercase();
+        let mut used = vec![false; self.files.len()];
+        let by_path: HashMap<String, usize> = self.files.iter().enumerate().filter_map(|(i, d)| Some((key(d.file.as_ref()?), i))).collect();
+        let mut by_name: HashMap<String, Vec<usize>> = HashMap::new();
+        for (i, d) in self.files.iter().enumerate() {
+            if let Some(n) = d.file.as_ref().and_then(|p| p.file_name()) {
+                by_name.entry(n.to_string_lossy().to_lowercase()).or_default().push(i);
+            }
+        }
+        for d in self.cat.docs.iter_mut() {
+            let Some(f) = d.file.clone() else { continue };
+            if let Some(&i) = by_path.get(&key(&f)) {
+                used[i] = true;
+            } else if !f.exists() {
+                // the catalog still points where the file used to be: follow it to where it is now
+                let name = f.file_name().map(|n| n.to_string_lossy().to_lowercase()).unwrap_or_default();
+                if let Some(&i) = by_name.get(&name).and_then(|v| v.iter().find(|&&i| !used[i])) {
+                    used[i] = true;
+                    d.file = self.files[i].file.clone();
+                }
+            }
+        }
+        let extra: Vec<data::Doc> = self.files.iter().zip(&used).filter(|(_, u)| !**u).map(|(d, _)| d.clone()).collect();
+        self.cat.docs.extend(extra);
+        self.cat.docs.sort_by(|a, b| b.updated.cmp(&a.updated));
+        self.sel.clear();
+        self.anchor = None;
+    }
+
+    fn poll_files(&mut self, ctx: &egui::Context) {
+        let picked = self.picked_folder.lock().ok().and_then(|mut s| s.take());
+        if let Some(p) = picked {
+            let s = p.display().to_string();
+            if !self.st.folders.iter().any(|f| f.eq_ignore_ascii_case(&s)) {
+                self.st.folders.push(s);
+                self.st.save();
+                self.scan_folders(ctx);
+            }
+        }
+        let Some(rx) = self.files_rx.as_ref() else { return };
+        let mut merge = false;
+        let mut done = false;
+        while let Ok(m) = rx.try_recv() {
+            match m {
+                FilesMsg::Docs(d) => {
+                    self.files = d;
+                    merge = true;
+                }
+                FilesMsg::Info(id, i) => {
+                    self.file_info.insert(id, i);
+                }
+                FilesMsg::Done => done = true,
+            }
+        }
+        if merge {
+            self.merge_files();
+        }
+        if done {
+            self.files_rx = None;
+        }
+    }
+
     /// Reads a .glb / .gltf / .obj / .stl from disk and shows its real mesh.
     pub fn open_model(&mut self, ctx: &egui::Context, path: &std::path::Path) {
         let t = self.time(ctx);
@@ -1541,6 +1714,7 @@ impl App {
     /// Results from background work: the cache scan and the catalog watcher.
     fn poll_background(&mut self, ctx: &egui::Context) {
         self.poll_web(ctx);
+        self.poll_files(ctx);
         if let Some(rep) = self.cache_rx.as_ref().and_then(|rx| rx.try_recv().ok()) {
             self.cache_report = Some(rep);
             self.cache_rx = None;
@@ -1549,6 +1723,7 @@ impl App {
         let added = new.materials.len() as i64 - self.cat.materials.len() as i64;
         let docs_added = new.docs.len() as i64 - self.cat.docs.len() as i64;
         self.cat.docs = new.docs;
+        self.merge_files();
         self.cat.materials = new.materials;
         self.cat.load_ms = new.load_ms;
         self.mfilter_key = ("\u{0}".into(), None, false);

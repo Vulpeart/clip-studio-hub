@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Díla s nejvíce hodinami kreslení",
   "News": "Novinky",
   "Summary — the full list is under the bell": "Shrnutí — celý seznam je pod zvonečkem",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Vaše díla .clip — v tomto PC i v cloudu, na jednom místě",
   "This PC": "Tento PC",
   "Cloud": "Cloud",
   "COLLECTIONS": "KOLEKCE",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj nebo .stl — nebo soubor přetáhněte do okna",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Pouze miniatura: Clip Studio uchovává 3D data tohoto modelu zašifrovaná",
   "vertices": "vrcholů",
-  "triangles": "trojúhelníků"
+  "triangles": "trojúhelníků",
+  "Choose a folder with your artwork": "Vyberte složku se svými kresbami",
+  "Folders with artwork": "Složky s kresbami",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Projekty zobrazují také soubory .clip a .psd z těchto složek. Hub je pouze čte.",
+  "Remove": "Odebrat",
+  "Add folder": "Přidat složku",
+  "Scan again": "Skenovat znovu",
+  "Reading files…": "Čtení souborů…",
+  "{} files found": "Nalezeno souborů: {}",
+  "{} layers": "Vrstev: {}",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Vaše práce .clip a .psd — v tomto PC i v cloudu, na jednom místě"
 }

@@ -204,7 +204,11 @@ impl App {
         let mut y = info.top() + 112.0;
         for (ic, txt) in [
             (Icon::Clock, fill(tr("Edited {}", "編集 {}", "Editado {}"), &[&relative(&d.updated, self.now)])),
-            (Icon::Brush, fill(tr("{} of work", "作業時間 {}", "{} de trabalho"), &[&hours(d.working_ms)])),
+            if d.uuid.starts_with("file:") {
+                (Icon::Frame, self.doc_detail(&d))
+            } else {
+                (Icon::Brush, fill(tr("{} of work", "作業時間 {}", "{} de trabalho"), &[&hours(d.working_ms)]))
+            },
             (if d.loc == Loc::Synced { Icon::Cloud } else { Icon::Monitor }, if d.loc == Loc::Synced { tr("Synced to the cloud", "クラウドと同期済み", "Sincronizado com a nuvem").to_string() } else { tr("Saved on this PC", "このPCに保存", "Salvo neste PC").to_string() }),
         ] {
             icons::draw(&p, Pos2::new(info.left() + 8.0, y), 14.0, ic, TEXT_LOW());
@@ -256,7 +260,7 @@ impl App {
             self.thumb_or_shimmer(ui, &format!("d:{}", d.uuid), &d.thumb, th, true, Icon::Image, egui::CornerRadius::same(6));
             let name = self.doc_name(i).to_string();
             text_trunc(&p, Pos2::new(th.right() + 12.0, row.center().y - 17.0), &name, semibold(13.5), TEXT_HI(), row.width() - th.width() - 80.0);
-            p.text(Pos2::new(th.right() + 12.0, row.center().y + 9.0), Align2::LEFT_CENTER, format!("{} · {}", relative(&d.updated, self.now), hours(d.working_ms)), regular(12.0), TEXT_LOW());
+            p.text(Pos2::new(th.right() + 12.0, row.center().y + 9.0), Align2::LEFT_CENTER, format!("{} · {}", relative(&d.updated, self.now), self.doc_meta(&d)), regular(12.0), TEXT_LOW());
             if hv > 0.01 {
                 let pr = Rect::from_center_size(Pos2::new(row.right() - 24.0, row.center().y), Vec2::splat(30.0));
                 p.circle_filled(pr.center(), 15.0, alpha(BLUE(), hv));
@@ -381,6 +385,31 @@ impl App {
         }
     }
 
+    /// Short second line for a project: hours of work, or the format and canvas size of a folder file.
+    pub fn doc_meta(&self, d: &Doc) -> String {
+        if !d.uuid.starts_with("file:") {
+            return hours(d.working_ms);
+        }
+        match self.file_info.get(&d.uuid) {
+            Some(i) if i.width > 0 => format!("{} · {}×{}", file_ext(d), i.width, i.height),
+            _ => file_ext(d).to_string(),
+        }
+    }
+
+    /// Full description of a folder file: size, resolution, layers, file size.
+    pub fn doc_detail(&self, d: &Doc) -> String {
+        let Some(i) = self.file_info.get(&d.uuid) else { return file_ext(d).to_string() };
+        let mut parts = vec![format!("{} · {} × {} px", file_ext(d), i.width, i.height)];
+        if i.dpi > 0 {
+            parts.push(format!("{} dpi", i.dpi));
+        }
+        if i.layers > 0 {
+            parts.push(fill(tr("{} layers", "{}レイヤー", "{} camadas"), &[&i.layers]));
+        }
+        parts.push(crate::disk::fmt_bytes(i.bytes));
+        parts.join(" · ")
+    }
+
     fn time_chart(&mut self, ui: &mut Ui, r: Rect) {
         let p = ui.painter().clone();
         p.rect(r, R_CARD, SURF1(), Stroke::new(1.0, LINE()), StrokeKind::Inside);
@@ -458,7 +487,7 @@ impl App {
             ui.vertical(|ui| {
                 ui.label(egui::RichText::new(tr("Projects", "プロジェクト", "Projetos")).font(semibold(26.0)).color(TEXT_HI()));
                 ui.add_space(-6.0);
-                ui.label(egui::RichText::new(tr("Your .clip artworks — on this PC and in the cloud, in one place", ".clipの作品を、このPCもクラウドもひとつの場所に", "Suas obras .clip — neste PC e na nuvem, num só lugar")).font(regular(13.5)).color(TEXT_LOW()));
+                ui.label(egui::RichText::new(tr("Your .clip and .psd artworks — on this PC and in the cloud, in one place", ".clip と .psd の作品を、このPCもクラウドもひとつの場所に", "Suas obras .clip e .psd — neste PC e na nuvem, num só lugar")).font(regular(13.5)).color(TEXT_LOW()));
             });
             ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                 let mut s = self.scope;
@@ -761,7 +790,8 @@ impl App {
         let key = format!("d:{}", d.uuid);
         self.thumb_or_shimmer(ui, &key, &d.thumb, img, false, Icon::Image, egui::CornerRadius::same(8));
         // location badge
-        let (bic, bcol, btxt) = if d.loc == Loc::Synced { (Icon::Cloud, OK(), tr("Cloud", "クラウド", "Nuvem")) } else { (Icon::Monitor, TEXT_MID(), tr("This PC", "このPC", "Neste PC")) };
+        let ext = file_ext(&d);
+        let (bic, bcol, btxt) = if !ext.is_empty() { (Icon::Folder, TEXT_MID(), ext) } else if d.loc == Loc::Synced { (Icon::Cloud, OK(), tr("Cloud", "クラウド", "Nuvem")) } else { (Icon::Monitor, TEXT_MID(), tr("This PC", "このPC", "Neste PC")) };
         let bw = text_w(ui, btxt, semibold(10.5)) + 30.0;
         let br = Rect::from_min_size(img.min + egui::vec2(8.0, 8.0), egui::vec2(bw, 22.0));
         p.rect_filled(br, 11, alpha(BG0(), 0.78));
@@ -789,7 +819,7 @@ impl App {
         }
         let name = self.doc_name(i).to_string();
         text_trunc(&p, Pos2::new(r.left() + 12.0, img.bottom() + 9.0), &name, semibold(13.5), TEXT_HI(), r.width() - 24.0);
-        p.text(Pos2::new(r.left() + 12.0, img.bottom() + 38.0), Align2::LEFT_CENTER, format!("{} · {}", relative(&d.updated, self.now), hours(d.working_ms)), regular(12.0), TEXT_LOW());
+        p.text(Pos2::new(r.left() + 12.0, img.bottom() + 38.0), Align2::LEFT_CENTER, format!("{} · {}", relative(&d.updated, self.now), self.doc_meta(&d)), regular(12.0), TEXT_LOW());
         let stroke = if sv > 0.0 { Stroke::new(2.0, alpha(ACCENT(), sv)) } else { Stroke::new(1.0, lerp(LINE(), alpha(ACCENT(), 0.45), hv)) };
         p.rect_stroke(r, R_CARD, stroke, StrokeKind::Inside);
         if resp.hovered() {
@@ -823,7 +853,7 @@ impl App {
             icons::draw(&p, Pos2::new(x + w * 0.42, r.center().y), 13.0, Icon::StarFill, WARN());
         }
         p.text(Pos2::new(x + w * 0.46, r.center().y), Align2::LEFT_CENTER, relative(&d.updated, self.now), regular(13.0), TEXT_MID());
-        p.text(Pos2::new(x + w * 0.62, r.center().y), Align2::LEFT_CENTER, hours(d.working_ms), regular(13.0), TEXT_MID());
+        p.text(Pos2::new(x + w * 0.62, r.center().y), Align2::LEFT_CENTER, self.doc_meta(&d), regular(13.0), TEXT_MID());
         let (ic, col, txt) = if d.loc == Loc::Synced { (Icon::Cloud, OK(), tr("Cloud", "クラウド", "Nuvem")) } else { (Icon::Monitor, TEXT_MID(), tr("This PC", "このPC", "Neste PC")) };
         let pill = Rect::from_min_size(Pos2::new(x + w * 0.78, r.center().y - 12.0), egui::vec2(96.0, 24.0));
         p.rect_filled(pill, 12, alpha(col, 0.12));
@@ -1280,5 +1310,16 @@ fn today_label(now: i64) -> String {
         }
         // 1970-01-01 was a Thursday: k = 0 is Thursday, so Monday-first index is k + 3
         _ => table_date(true, 0, m as usize, d as u32, (k + 3) % 7).unwrap_or_default(),
+    }
+}
+
+/// "CLIP" / "PSD" for files from the user's folders, empty for catalog artworks.
+fn file_ext(d: &Doc) -> &'static str {
+    if !d.uuid.starts_with("file:") {
+        return "";
+    }
+    match d.file.as_ref().and_then(|p| p.extension()).and_then(|e| e.to_str()).map(|e| e.to_ascii_lowercase()).as_deref() {
+        Some("psd") => "PSD",
+        _ => "CLIP",
     }
 }

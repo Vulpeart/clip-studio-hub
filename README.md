@@ -54,6 +54,10 @@ The landing page answers "what was I doing?" in one look.
 
 - Every artwork on this PC and in Clip Studio's cloud, as a **grid** or a **list**, filtered by *All /
   This PC / Cloud*.
+- **Your own folders too**: `.clip` and `.psd` files in folders you choose (Settings → *Folders with
+  artwork*; a `D:\` drive is suggested on first run) show up next to the catalog, with their real
+  preview, canvas size, resolution and layer count. A catalog entry whose file was moved is matched to
+  the file's new location, so nothing is listed twice.
 - **Multi-select** like a file manager: Ctrl-click, Shift-click ranges, Ctrl+A.
 - **Rename in Hub** (F2) and **Hide from Hub** (Del): stored in the Hub's own settings file, never in
   your `.clip` files. Clip Studio itself keeps showing the original names.
@@ -138,6 +142,7 @@ One search box for artworks, materials and commands, keyboard-driven (↑ ↓ En
 | | |
 |---|---|
 | CELSYS install folder, `.clip` files, brushes, materials | **Read only.** SQLite catalogs are opened with `SQLITE_OPEN_READ_ONLY`. |
+| `.clip` / `.psd` files in your folders | **Read only.** A `.clip`'s embedded database is copied to a temp file, queried read-only, and the copy is deleted. A `.psd` preview is decoded from its merged image. Previews are cached in `%LOCALAPPDATA%\ClipStudioHub\thumbs`. |
 | Account, license, subscription, sign-in data | **Never read, never written.** |
 | What the Hub writes | Its own settings in `%APPDATA%\ClipStudioHub\state.json` (language, theme, hidden or renamed artworks) and an image cache under `%LOCALAPPDATA%`. |
 | Network | Only the public CLIP STUDIO ASSETS pages and their images, for the community picks. No telemetry, no accounts. Set `HUB_NO_WEB=1` to turn the network off entirely. |
@@ -210,6 +215,7 @@ src/
   pages.rs      Home, Projects, Materials, Account pages
   assets.rs     CLIP STUDIO ASSETS browser and offline cache
   data.rs       read-only catalog loading, demo data, dates, Hub settings
+  localfiles.rs .clip / .psd folder scan, previews and canvas info (read-only), folder picker
   model3d.rs    3D file loaders (glTF/GLB, OBJ, STL), primitives, CPU rasterizer, file dialog
   preview3d.rs  3D window: camera, input, stage, card view
   soft.rs       software renderer for egui

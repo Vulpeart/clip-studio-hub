@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Роботи з найбільшою кількістю годин малювання",
   "News": "Новини",
   "Summary — the full list is under the bell": "Підсумок — повний список під дзвіночком",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Ваші роботи .clip — на цьому ПК і в хмарі, в одному місці",
   "This PC": "Цей ПК",
   "Cloud": "Хмара",
   "COLLECTIONS": "КОЛЕКЦІЇ",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj або .stl — або перетягніть файл у вікно",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Лише мініатюра: Clip Studio зберігає 3D-дані цієї моделі в зашифрованому вигляді",
   "vertices": "вершин",
-  "triangles": "трикутників"
+  "triangles": "трикутників",
+  "Choose a folder with your artwork": "Виберіть папку з вашими роботами",
+  "Folders with artwork": "Папки з роботами",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Проєкти також показують файли .clip і .psd із цих папок. Hub лише читає їх.",
+  "Remove": "Видалити",
+  "Add folder": "Додати папку",
+  "Scan again": "Сканувати знову",
+  "Reading files…": "Читання файлів…",
+  "{} files found": "Знайдено файлів: {}",
+  "{} layers": "Шарів: {}",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Ваші роботи .clip і .psd — на цьому ПК і в хмарі, в одному місці"
 }

@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "En çok çizim saati olan çalışmalar",
   "News": "Haberler",
   "Summary — the full list is under the bell": "Özet — tam liste zil simgesinin altında",
-  "Your .clip artworks — on this PC and in the cloud, in one place": ".clip çizimleriniz — bu bilgisayarda ve bulutta, tek yerde",
   "This PC": "Bu bilgisayar",
   "Cloud": "Bulut",
   "COLLECTIONS": "KOLEKSİYONLAR",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj veya .stl — ya da dosyayı pencereye bırakın",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Yalnızca küçük resim: Clip Studio bu modelin 3D verilerini şifreli tutuyor",
   "vertices": "köşe",
-  "triangles": "üçgen"
+  "triangles": "üçgen",
+  "Choose a folder with your artwork": "Çizimlerinin olduğu bir klasör seç",
+  "Folders with artwork": "Çizim klasörleri",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Projeler bu klasörlerdeki .clip ve .psd dosyalarını da listeler. Hub bunları yalnızca okur.",
+  "Remove": "Kaldır",
+  "Add folder": "Klasör ekle",
+  "Scan again": "Yeniden tara",
+  "Reading files…": "Dosyalar okunuyor…",
+  "{} files found": "{} dosya bulundu",
+  "{} layers": "{} katman",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Tüm .clip ve .psd çalışmaların — bu bilgisayarda ve bulutta, tek yerde"
 }

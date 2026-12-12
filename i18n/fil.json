@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Mga likha na may pinakamaraming oras ng pagguhit",
   "News": "Balita",
   "Summary — the full list is under the bell": "Buod — nasa ilalim ng kampana ang buong listahan",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Ang iyong mga .clip na likha — sa PC na ito at sa cloud, nasa iisang lugar",
   "This PC": "Itong PC",
   "Cloud": "Cloud",
   "COLLECTIONS": "MGA KOLEKSYON",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj o .stl — o i-drop ang file sa window",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Thumbnail lang: naka-encrypt ang 3D data ng model na ito sa Clip Studio",
   "vertices": "vertices",
-  "triangles": "triangles"
+  "triangles": "triangles",
+  "Choose a folder with your artwork": "Pumili ng folder na may artwork mo",
+  "Folders with artwork": "Mga folder ng artwork",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Inililista rin ng Projects ang mga .clip at .psd file sa mga folder na ito. Binabasa lang ng Hub ang mga ito.",
+  "Remove": "Alisin",
+  "Add folder": "Magdagdag ng folder",
+  "Scan again": "I-scan muli",
+  "Reading files…": "Binabasa ang mga file…",
+  "{} files found": "{} file ang nahanap",
+  "{} layers": "{} layer",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Ang iyong mga .clip at .psd artwork — sa PC na ito at sa cloud, sa iisang lugar"
 }

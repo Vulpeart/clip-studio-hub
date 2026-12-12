@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "绘制时间最长的作品",
   "News": "新闻",
   "Summary — the full list is under the bell": "摘要 — 完整列表在铃铛里",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "你的 .clip 作品 — 此电脑和云端，集中在一处",
   "This PC": "此电脑",
   "Cloud": "云端",
   "COLLECTIONS": "合集",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb、.gltf、.obj 或 .stl — 也可将文件拖放到窗口上",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "仅缩略图：Clip Studio 对此模型的 3D 数据加密保存",
   "vertices": "顶点",
-  "triangles": "三角形"
+  "triangles": "三角形",
+  "Choose a folder with your artwork": "选择存放作品的文件夹",
+  "Folders with artwork": "作品文件夹",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "“项目”也会列出这些文件夹中的 .clip 和 .psd 文件。Hub 只读取它们。",
+  "Remove": "移除",
+  "Add folder": "添加文件夹",
+  "Scan again": "重新扫描",
+  "Reading files…": "正在读取文件…",
+  "{} files found": "找到 {} 个文件",
+  "{} layers": "{} 个图层",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "你的 .clip 和 .psd 作品——本机与云端，集中一处"
 }

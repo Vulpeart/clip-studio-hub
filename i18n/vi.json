@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "Tác phẩm có nhiều giờ vẽ nhất",
   "News": "Tin tức",
   "Summary — the full list is under the bell": "Tóm tắt — danh sách đầy đủ nằm ở biểu tượng chuông",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Các tác phẩm .clip của bạn — trên PC này và trên đám mây, gói gọn một nơi",
   "This PC": "PC này",
   "Cloud": "Đám mây",
   "COLLECTIONS": "BỘ SƯU TẬP",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj hoặc .stl — hoặc thả tệp vào cửa sổ",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Chỉ có ảnh thu nhỏ: Clip Studio giữ dữ liệu 3D của mô hình này ở dạng mã hóa",
   "vertices": "đỉnh",
-  "triangles": "tam giác"
+  "triangles": "tam giác",
+  "Choose a folder with your artwork": "Chọn thư mục chứa tác phẩm của bạn",
+  "Folders with artwork": "Thư mục tác phẩm",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Mục Dự án cũng liệt kê các tệp .clip và .psd trong các thư mục này. Hub chỉ đọc chúng.",
+  "Remove": "Xóa",
+  "Add folder": "Thêm thư mục",
+  "Scan again": "Quét lại",
+  "Reading files…": "Đang đọc tệp…",
+  "{} files found": "Tìm thấy {} tệp",
+  "{} layers": "{} lớp",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Các tác phẩm .clip và .psd của bạn — trên máy này và trên đám mây, ở một nơi"
 }

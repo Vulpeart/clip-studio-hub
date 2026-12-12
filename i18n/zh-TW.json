@@ -196,7 +196,6 @@
   "Artworks with the most drawing hours": "繪製時間最長的作品",
   "News": "新聞",
   "Summary — the full list is under the bell": "摘要 — 完整清單在鈴鐺裡",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "你的 .clip 作品 — 此電腦與雲端，集中在同一處",
   "This PC": "此電腦",
   "Cloud": "雲端",
   "COLLECTIONS": "合集",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb、.gltf、.obj 或 .stl — 也可將檔案拖放到視窗上",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "僅縮圖：Clip Studio 對此模型的 3D 資料加密儲存",
   "vertices": "頂點",
-  "triangles": "三角形"
+  "triangles": "三角形",
+  "Choose a folder with your artwork": "選擇存放作品的資料夾",
+  "Folders with artwork": "作品資料夾",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "「專案」也會列出這些資料夾中的 .clip 和 .psd 檔案。Hub 只會讀取它們。",
+  "Remove": "移除",
+  "Add folder": "新增資料夾",
+  "Scan again": "重新掃描",
+  "Reading files…": "正在讀取檔案…",
+  "{} files found": "找到 {} 個檔案",
+  "{} layers": "{} 個圖層",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "你的 .clip 和 .psd 作品——本機與雲端，集中一處"
 }

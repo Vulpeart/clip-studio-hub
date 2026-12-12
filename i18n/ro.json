@@ -235,7 +235,6 @@
   "Artworks with the most drawing hours": "Lucrările cu cele mai multe ore de desen",
   "News": "Noutăți",
   "Summary — the full list is under the bell": "Rezumat — lista completă e sub clopoțel",
-  "Your .clip artworks — on this PC and in the cloud, in one place": "Lucrările tale .clip — pe acest PC și în cloud, într-un singur loc",
   "This PC": "Acest PC",
   "Cloud": "Cloud",
   "COLLECTIONS": "COLECȚII",
@@ -350,5 +349,15 @@
   ".glb, .gltf, .obj or .stl — or drop the file on the window": ".glb, .gltf, .obj sau .stl — sau trage fișierul în fereastră",
   "Thumbnail only: Clip Studio keeps this model's 3D data encrypted": "Doar miniatură: Clip Studio păstrează criptate datele 3D ale acestui model",
   "vertices": "vârfuri",
-  "triangles": "triunghiuri"
+  "triangles": "triunghiuri",
+  "Choose a folder with your artwork": "Alege un folder cu lucrările tale",
+  "Folders with artwork": "Foldere cu lucrări",
+  "Projects also lists the .clip and .psd files in these folders. The Hub only reads them.": "Proiecte afișează și fișierele .clip și .psd din aceste foldere. Hub doar le citește.",
+  "Remove": "Elimină",
+  "Add folder": "Adaugă folder",
+  "Scan again": "Scanează din nou",
+  "Reading files…": "Se citesc fișierele…",
+  "{} files found": "{} fișiere găsite",
+  "{} layers": "{} straturi",
+  "Your .clip and .psd artworks — on this PC and in the cloud, in one place": "Lucrările tale .clip și .psd — pe acest PC și în cloud, într-un singur loc"
 }
